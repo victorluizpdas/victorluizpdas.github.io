@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comrade Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-animation"></div>
+
+    <header>
+        <h1>☭ COMRADE MUSIC PLAYER ☭</h1>
+        <p>Aqui a playlist pertence aos trabalhadores.</p>
+        <p class="reference">"De cada usuário segundo sua capacidade, para cada música segundo sua necessidade."</p>
+    </header>
+
+    <nav>
+        <button id="playBtn">▶ Play</button>
+        <button id="pauseBtn">⏸ Pause</button>
+        <button id="nextBtn">⏭ Próxima</button>
+        <button id="prevBtn">⏮ Anterior</button>
+    </nav>
+
+    <section class="player">
+        <img src="imagens/musica.png" alt="Capa do álbum" class="album-cover-player">
+
+        <div class="player-info">
+            <h2>Tocando Agora</h2>
+            <p>Red Sun in The Sky</p>
+            <audio id="player" autoplay>
+                <source src="audio/mao_zedong.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </section>
+
+    <section class="albums-section">
+        <h2>Álbuns Populares do Plano Quinquenal</h2>
+
+        <div class="albums">
+
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_01.png" alt="Capa do Álbum" class="album-cover"><h3>84 95 - Volume 1</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_02.png" alt="Capa do Álbum" class="album-cover"><h3>D.Silvestre</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_03.png" alt="Capa do Álbum" class="album-cover"><h3>The Collge Dropout</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_04.png" alt="Capa do Álbum" class="album-cover"><h3>The Rainbow Goblins</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_05.png" alt="Capa do Álbum" class="album-cover"><h3>In Rainbows</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_06.png" alt="Capa do Álbum" class="album-cover"><h3>Late Registration</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_07.png" alt="Capa do Álbum" class="album-cover"><h3>Graduation</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_08.png" alt="Capa do Álbum" class="album-cover"><h3>My Beautiful Dark Twisted Fantasy</h3>  </div></div>
+            <div class="album-container"><div class="album-card"><img src="imagens/capa_album_09.png" alt="Capa do Álbum" class="album-cover"><h3>Lavô Tá Novo</h3>  </div></div>
+
+        </div>
+    </section>
+
+    <section class="quotes">
+        <h2>Referências Históricas Totalmente Necessárias</h2>
+        <ul>
+            <li>☭ Não existe playlist privada, existe playlist coletiva.</li>
+            <li>☭ Você não escolhe a música, a música escolhe você.</li>
+            <li>☭ Todos os álbuns são iguais, mas alguns são mais iguais que outros.</li>
+            <li>☭ O botão "shuffle" redistribui as músicas igualmente.</li>
+            <li>☭ O volume máximo é 100%, mas pertence ao povo.</li>
+            <li>☭ O buffering foi nacionalizado.</li>
+            <li>☭ Seu histórico de reprodução agora é patrimônio público.</li>
+            <li>☭ Os bugs foram coletivizados.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>☭ Comrade Music Player v1.0</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
